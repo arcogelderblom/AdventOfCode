@@ -6,7 +6,7 @@
 [![AoC 2023](https://img.shields.io/badge/2023-⭐%2028-gray?logo=adventofcode&labelColor=3c8d0d)](https://adventofcode.com/2023)
 [![AoC 2024](https://img.shields.io/badge/2024-⭐%2050-gray?logo=adventofcode&labelColor=3c8d0d)](https://adventofcode.com/2024)
 [![AoC 2025](https://img.shields.io/badge/2025-⭐%2019-gray?logo=adventofcode&labelColor=3c8d0d)](https://adventofcode.com/2025)
-[![AoC 2025](https://img.shields.io/badge/2026-⭐%2000-gray?logo=adventofcode&labelColor=3c8d0d)](https://adventofcode.com/2026)
+[![AoC 2025](https://img.shields.io/badge/2026-⭐%2004-gray?logo=adventofcode&labelColor=3c8d0d)](https://adventofcode.com/2026)
 
 My entry for the different years of Advent Of Code
 
@@ -19,7 +19,7 @@ My entry for the different years of Advent Of Code
 | 2023 | 28 :star2: |
 | 2024 | 50 :star2: |
 | 2025 | 19 :star2: |
-| 2026 | 0 :star2: |
+| 2026 | 4 :star2: |
 
 ## Input files
 As per request by Eric Wastl the actual input files that I've got for my entry are hidden inside of a submodule that points to a private repository. All my solutions however should be able to run all possible inputs, so grab yours and try it out!
